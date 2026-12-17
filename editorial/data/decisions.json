@@ -2870,5 +2870,22 @@
       "D156",
       "D158"
     ]
+  },
+  {
+    "id": "D176",
+    "subject": "retreat",
+    "attribute": "conversation_format",
+    "value": "Most conversations at the retreat take place outside moderated discussions in which all eight men sit in a circle. The men may occasionally gather to hear one of them share a personal experience.",
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Author statement in the ChatGPT handoff Hard-Negotiations-Retreat-Conversations.md, H1, supplied to Codex on 2026-12-17: \"the actual conversations at the retreat are for the most part NOT everyone in a circle having a moderated discussion. It could be two people out for a ciggarette, four people over the grill making meat, or semi-formal things where one person is sharing something personal about himself.\" The examples establish no particular scene or personal habit."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D004"
+    ]
   }
 ]
