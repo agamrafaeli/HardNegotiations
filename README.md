@@ -45,6 +45,8 @@ Output is JSON, with stable IDs and decision references. Unknown professions and
 
 All queries require valid data. If committed decisions conflict, validation exits nonzero and prints their IDs instead of giving a misleading report. Reusable SQL lives in `editorial/queries/`; you can also query the generated database with any SQLite client. `impact` follows explicit `depends_on` edges transitively, including the selected decision. It cannot discover dependencies that have not been recorded. Pair it with a search of the manuscript and related subjects before changing a plot point.
 
+The provisional sixteen-character roster and eight-couple development matrix are recorded as independent decisions, alongside confirmed group constraints. Run `python3 editorial/tools/editorial.py reports` to generate nine private JSON reports and `editorial/generated/character-matrices.md`. Use `query roster`, `couples`, `civilian`, `military`, `households`, `negotiations`, `relationships`, `unresolved` or `constraints` for one working report. These reports default to an undated working roster and label proposals explicitly; the existing canon queries remain committed-only. See the [character database conventions](editorial/README.md#character-development-conversation-2026-12-17) for statuses, temporal scope and open historical questions.
+
 ## Writing and extending the project
 
 Read [AGENTS.md](AGENTS.md) and the [book-github skill](.agents/skills/book-github/SKILL.md) before editing. Read the [editorial guide](editorial/README.md) for the source schema, temporal semantics, ledger and author-approval workflow.
