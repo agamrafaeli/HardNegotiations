@@ -38,7 +38,7 @@ Two active committed values for the same subject and attribute cannot differ dur
 
 ## Initial canon and remaining decisions
 
-The independent initial decisions preserve the title, historical period (October 2002–October 2027), self-organized retreat attended by the husbands, husbands' age range and professional context, sectors, minimum female protagonist share, marriage-negotiation themes, and eight Israeli couples. Their authoritative values and provenance are in `data/decisions.json`. The retreat's 2030 year is author-proposed rather than committed because it is provisional. Individual character details and each couple's finances remain unassigned.
+The independent initial decisions preserve the title, historical period (October 2002–October 2027), self-organized retreat attended by the husbands, husbands' age range and professional context, sectors, minimum female protagonist share, marriage-negotiation themes, and eight Israeli couples. Their authoritative values and provenance are in `data/decisions.json`. The retreat's 2030 year is author-proposed rather than committed because it is provisional. Individual character details are now recorded as working proposals; actual financial circumstances and the timing of negotiations remain unassigned.
 
 The age range is stored as `husbands.age_range_at_retreat`. Record individual retreat ages under `age_at_retreat`, not timeless `age`; date-specific birth information belongs in `birth_date`. The checker compares committed male ages and `career_sector` values against applicable group limits. It checks `protagonist` boolean flags against the female fraction at each snapshot, rejecting a partial cast only if even its best possible completion cannot satisfy the quota. Unfinished flags appear in the `missing` report; no women or men are automatically designated protagonists.
 
@@ -57,3 +57,34 @@ See the root README for commands. SQL templates expose profession and financial 
 Before changing a plot point, inspect its decision, `impact`, linked decisions, relevant subjects and periods, and applicable corrections. Search `src/` manually for affected passages. An empty impact result means no recorded dependency edges, not proof of no literary consequences. Add `depends_on` when recording a genuinely dependent assertion. Dependencies are decision references, not literary text.
 
 Put optional reports under `generated/` (ignored). Put research and evidence under `editorial/`, with provenance and any privacy constraints; no research files are initialized because none were supplied. Keep all literary prose exclusively in `src/`.
+
+## Character development conversation, 2026-12-17
+
+The supplied character-development request is recorded as D015–D173. D015–D032 capture context and binding group constraints; D033–D048 establish all sixteen protagonists. D049–D134 hold the provisional individual roster, D135–D158 the provisional relationship/negotiation starting points, D159–D161 the unapproved reserve-cessation reasons, and D162–D173 the twelve open questions and historical checks. Existing identities, prior decisions and HN-001 are preserved. No existing confirmed assertion conflicted with the handoff. The retreat year remains proposed under D003.
+
+The existing source schema and SQLite tables are unchanged. Each independently decidable attribute remains a decision with its own status, provenance, effective interval, supersession and dependencies. `committed` corresponds to confirmed, `proposed` to provisional; `undecided`, `rejected` and `superseded` retain their existing meanings. Individual names, professions, assignments, service status, ranks and relationship details require approval. The explicit group totals and protagonist designations are committed. No surname, birth date, child count, medical diagnosis, historical posting, transition date or negotiation outcome has been inferred.
+
+`service` distinguishes `active_reserve`, `inactive_reserve`, `career_officer` and `civilian`. `military_assignment` contains `unit`, `category` and `tenure`; inactive reservists retain historical appointments, while active appointments are current only within the unplaced working roster. A profession and military service can coexist. Assignments do not establish verified institutional names or a service chronology. `military_post` and `rank` are independent decisions. Household participation is derived from both partners' service decisions and includes career military service as well as active reserves. A separated couple remains linked editorially; its marital status is a separate proposal.
+
+Open effective bounds on the provisional roster mean that its fictional timing has not been placed. They do not assert that a job, marriage dynamic or service arrangement lasted throughout 2002–2027 or began on the conversation date. Date-specific historical assertions can be appended when approved. Working snapshots retain temporal warnings, decision IDs, provenance and competing proposals; canon queries continue to use committed decisions only. A rejected proposal does not retract committed canon. The financial negotiation topic is separate from actual `financial_circumstances`, which remain unknown.
+
+Generate all nine private reference reports and a human-readable Markdown matrix bundle:
+
+```sh
+python3 editorial/tools/editorial.py reports
+# Outputs editorial/generated/character-matrices.md and nine JSON reports.
+python3 editorial/tools/editorial.py query roster
+python3 editorial/tools/editorial.py query couples
+python3 editorial/tools/editorial.py query civilian
+python3 editorial/tools/editorial.py query military
+python3 editorial/tools/editorial.py query households
+python3 editorial/tools/editorial.py query negotiations
+python3 editorial/tools/editorial.py query relationships
+python3 editorial/tools/editorial.py query unresolved
+python3 editorial/tools/editorial.py query constraints
+python3 editorial/tools/editorial.py query military --at 2010-01-01
+```
+
+The new reports default to an undated working roster. `--at` selects a fictional snapshot and does not confirm the timing of an undated proposal. Existing SQL queries retain their default date of 2030-01-01. The `unresolved` report includes proposals and status history alongside the twelve explicit questions; `constraints` includes binding group decisions and the complete Correction Ledger. Generated files are disposable, ignored, and never read by the public site builder.
+
+Validation checks the working cast against the committed totals, military background categories, reserve and career service counts, profession coverage, couple membership and HN-001. Checking a provisional roster against binding constraints does not approve the roster or verify military history. Ranks, appointment plausibility, liaison designation, exact dates and the relationship between Yael's proposed business and military pension remain open for author decisions/research.

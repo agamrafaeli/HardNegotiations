@@ -28,7 +28,9 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(len(rows),16)
         self.assertTrue(all(r['profession']=='UNDECIDED' for r in rows))
         self.assertEqual(len(self.query('finances',at='2030-01-01')),8)
-        self.assertEqual(len(self.query('missing',at='2030-01-01')),88)
+        # All sixteen protagonist designations are now author-confirmed; names,
+        # professions, biographies and actual financial circumstances remain open.
+        self.assertEqual(len(self.query('missing',at='2030-01-01')),72)
     def test_time_specific_professions_and_overlap(self):
         self.add(effective_from='2002-10-01',effective_to='2010-12-31')
         self.add('TEST2',value='Another test value',effective_from='2011-01-01')
@@ -46,7 +48,8 @@ class EditorialTests(unittest.TestCase):
             self.assertEqual(ed.validate(self.data),[])
             self.data=data
     def test_ai_proposal_is_not_canon(self):
-        row=self.add(provenance={'kind':'ai','source':'test'},status='proposed')
+        proposal=next(d for d in self.data['decisions'] if d['subject']=='M01' and d['attribute']=='profession')
+        row=self.add(provenance={'kind':'ai','source':'test'},status='proposed',supersedes=proposal['id'])
         self.assertEqual(ed.validate(self.data),[])
         self.assertEqual(self.query('professions',at='2030-01-01')[8]['profession'],'UNDECIDED')
         row['status']='committed'; self.assertTrue(ed.validate(self.data))
@@ -112,8 +115,9 @@ class EditorialTests(unittest.TestCase):
                 self.assertEqual([r['id'] for r in rows],[expected])
         finally: con.close()
     def test_impact_transitive(self):
+        existing={r['id'] for r in self.query('impact',decision='D003')}
         self.add(depends_on=['D003']); self.add('TEST2',depends_on=['TEST1'])
-        self.assertEqual({r['id'] for r in self.query('impact',decision='D003')},{'D003','TEST1','TEST2'})
+        self.assertEqual({r['id'] for r in self.query('impact',decision='D003')},existing|{'TEST1','TEST2'})
     def test_bad_records(self):
         for update in ({'effective_from':'2030-02-30'},{'subject':'missing'},{'depends_on':['missing']},{'status':'invented'},{'effective_from':'2031-01-01','effective_to':'2030-01-01'}):
             with self.subTest(update=update):

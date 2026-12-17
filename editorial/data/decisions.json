@@ -166,5 +166,2729 @@
     "effective_to": null,
     "supersedes": null,
     "depends_on": []
+  },
+  {
+    "id": "D015",
+    "subject": "book",
+    "attribute": "central_character_count",
+    "value": 16,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit authorial book context; counts concern the central cast, not a dated scene."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D016",
+    "subject": "book",
+    "attribute": "male_protagonist_count",
+    "value": 8,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit authorial book context; counts concern the central cast, not a dated scene."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D017",
+    "subject": "book",
+    "attribute": "female_protagonist_count",
+    "value": 8,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit authorial book context; counts concern the central cast, not a dated scene."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D018",
+    "subject": "book",
+    "attribute": "couple_count",
+    "value": 8,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit authorial book context; counts concern the central cast, not a dated scene."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D019",
+    "subject": "book",
+    "attribute": "negotiation_focus",
+    "value": "Negotiations rarely explicitly recognized as negotiations, particularly within Israeli marriages, professional careers, military service and family finances.",
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D020",
+    "subject": "book",
+    "attribute": "protagonist_equality",
+    "value": "The women are protagonists in their own right; the retreat provides narrative framing without determining whose perspective is more important.",
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D004",
+      "D007"
+    ]
+  },
+  {
+    "id": "D021",
+    "subject": "book",
+    "attribute": "historical_anchors",
+    "value": "Israel's conflicts with Hezbollah",
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D002"
+    ]
+  },
+  {
+    "id": "D022",
+    "subject": "husbands",
+    "attribute": "military_background",
+    "value": "AMAN",
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §2 — Explicit binding authorial constraint; individual assignments remain working proposals."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D023",
+    "subject": "husbands",
+    "attribute": "field_intelligence_count",
+    "value": 4,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §2 — Explicit binding authorial constraint; individual assignments remain working proposals."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D024",
+    "subject": "husbands",
+    "attribute": "mahbam_count",
+    "value": 1,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §2 — Explicit binding authorial constraint; individual assignments remain working proposals."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D025",
+    "subject": "husbands",
+    "attribute": "senior_office_count",
+    "value": 2,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §2 — Explicit binding authorial constraint; individual assignments remain working proposals."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D026",
+    "subject": "husbands",
+    "attribute": "active_reserve_count",
+    "value": 5,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §2 — Explicit binding authorial constraint; individual assignments remain working proposals."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D027",
+    "subject": "husbands",
+    "attribute": "inactive_reserve_count",
+    "value": 3,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §2 — Explicit binding authorial constraint; individual assignments remain working proposals."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D028",
+    "subject": "husbands",
+    "attribute": "civilian_profession_count",
+    "value": 8,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §2 — Explicit binding authorial constraint; individual assignments remain working proposals."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D029",
+    "subject": "wives",
+    "attribute": "career_officer_count",
+    "value": 2,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §2 — Explicit binding authorial constraint; individual assignments remain working proposals."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D030",
+    "subject": "wives",
+    "attribute": "unit_8200_officer_count",
+    "value": 1,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §2 — Explicit binding authorial constraint; individual assignments remain working proposals."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D031",
+    "subject": "wives",
+    "attribute": "american_liaison_officer_count",
+    "value": 1,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §2 — Explicit binding authorial constraint; individual assignments remain working proposals."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D032",
+    "subject": "wives",
+    "attribute": "civilian_profession_count",
+    "value": 6,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §2 — Explicit binding authorial constraint; individual assignments remain working proposals."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D033",
+    "subject": "M01",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D016"
+    ]
+  },
+  {
+    "id": "D034",
+    "subject": "M02",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D016"
+    ]
+  },
+  {
+    "id": "D035",
+    "subject": "M03",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D016"
+    ]
+  },
+  {
+    "id": "D036",
+    "subject": "M04",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D016"
+    ]
+  },
+  {
+    "id": "D037",
+    "subject": "M05",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D016"
+    ]
+  },
+  {
+    "id": "D038",
+    "subject": "M06",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D016"
+    ]
+  },
+  {
+    "id": "D039",
+    "subject": "M07",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D016"
+    ]
+  },
+  {
+    "id": "D040",
+    "subject": "M08",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D016"
+    ]
+  },
+  {
+    "id": "D041",
+    "subject": "F01",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D017"
+    ]
+  },
+  {
+    "id": "D042",
+    "subject": "F02",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D017"
+    ]
+  },
+  {
+    "id": "D043",
+    "subject": "F03",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D017"
+    ]
+  },
+  {
+    "id": "D044",
+    "subject": "F04",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D017"
+    ]
+  },
+  {
+    "id": "D045",
+    "subject": "F05",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D017"
+    ]
+  },
+  {
+    "id": "D046",
+    "subject": "F06",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D017"
+    ]
+  },
+  {
+    "id": "D047",
+    "subject": "F07",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D017"
+    ]
+  },
+  {
+    "id": "D048",
+    "subject": "F08",
+    "attribute": "protagonist",
+    "value": true,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §1 — Explicit central-protagonist designation for the sixteen existing stable identities."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D017"
+    ]
+  },
+  {
+    "id": "D049",
+    "subject": "M01",
+    "attribute": "name",
+    "value": "Erez",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D050",
+    "subject": "M01",
+    "attribute": "profession",
+    "value": "Cybersecurity executive",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D028"
+    ]
+  },
+  {
+    "id": "D051",
+    "subject": "M01",
+    "attribute": "career_sector",
+    "value": "technology",
+    "status": "proposed",
+    "provenance": {
+      "kind": "ai",
+      "source": "Codex provisional reporting classification, 2026-12-17, based on the supplied working profession in the character development conversation, §3. Not an author-approved individual sector decision; startup sector classification remains general business rather than an invented industry."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D050",
+      "D006"
+    ]
+  },
+  {
+    "id": "D052",
+    "subject": "M01",
+    "attribute": "military_background",
+    "value": "AMAN",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D022"
+    ]
+  },
+  {
+    "id": "D053",
+    "subject": "M01",
+    "attribute": "service",
+    "value": "inactive_reserve",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D026",
+      "D027"
+    ]
+  },
+  {
+    "id": "D054",
+    "subject": "M01",
+    "attribute": "military_assignment",
+    "value": {
+      "unit": "Unit 8200",
+      "category": "unit_8200",
+      "tenure": "historical"
+    },
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D053",
+      "D052"
+    ]
+  },
+  {
+    "id": "D055",
+    "subject": "M01",
+    "attribute": "military_post",
+    "value": "SIGINT intelligence officer",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D054"
+    ]
+  },
+  {
+    "id": "D056",
+    "subject": "M02",
+    "attribute": "name",
+    "value": "Amir",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D057",
+    "subject": "M02",
+    "attribute": "profession",
+    "value": "Startup founder",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D028"
+    ]
+  },
+  {
+    "id": "D058",
+    "subject": "M02",
+    "attribute": "career_sector",
+    "value": "business",
+    "status": "proposed",
+    "provenance": {
+      "kind": "ai",
+      "source": "Codex provisional reporting classification, 2026-12-17, based on the supplied working profession in the character development conversation, §3. Not an author-approved individual sector decision; startup sector classification remains general business rather than an invented industry."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D057",
+      "D006"
+    ]
+  },
+  {
+    "id": "D059",
+    "subject": "M02",
+    "attribute": "military_background",
+    "value": "AMAN",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D022"
+    ]
+  },
+  {
+    "id": "D060",
+    "subject": "M02",
+    "attribute": "service",
+    "value": "inactive_reserve",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D026",
+      "D027"
+    ]
+  },
+  {
+    "id": "D061",
+    "subject": "M02",
+    "attribute": "military_assignment",
+    "value": {
+      "unit": "מחב״ם",
+      "category": "mahbam",
+      "tenure": "historical"
+    },
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D060",
+      "D059",
+      "D024"
+    ]
+  },
+  {
+    "id": "D062",
+    "subject": "M02",
+    "attribute": "military_post",
+    "value": "Information security officer",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D061"
+    ]
+  },
+  {
+    "id": "D063",
+    "subject": "M03",
+    "attribute": "name",
+    "value": "Yonatan",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D064",
+    "subject": "M03",
+    "attribute": "profession",
+    "value": "Venture capital principal",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D028"
+    ]
+  },
+  {
+    "id": "D065",
+    "subject": "M03",
+    "attribute": "career_sector",
+    "value": "business",
+    "status": "proposed",
+    "provenance": {
+      "kind": "ai",
+      "source": "Codex provisional reporting classification, 2026-12-17, based on the supplied working profession in the character development conversation, §3. Not an author-approved individual sector decision; startup sector classification remains general business rather than an invented industry."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D064",
+      "D006"
+    ]
+  },
+  {
+    "id": "D066",
+    "subject": "M03",
+    "attribute": "military_background",
+    "value": "AMAN",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D022"
+    ]
+  },
+  {
+    "id": "D067",
+    "subject": "M03",
+    "attribute": "service",
+    "value": "active_reserve",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D026",
+      "D027"
+    ]
+  },
+  {
+    "id": "D068",
+    "subject": "M03",
+    "attribute": "military_assignment",
+    "value": {
+      "unit": "לשכת ראש אמ״ן",
+      "category": "senior_office",
+      "tenure": "current"
+    },
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D067",
+      "D066",
+      "D025"
+    ]
+  },
+  {
+    "id": "D069",
+    "subject": "M03",
+    "attribute": "military_post",
+    "value": "Staff officer",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D068"
+    ]
+  },
+  {
+    "id": "D070",
+    "subject": "M04",
+    "attribute": "name",
+    "value": "Nadav",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D071",
+    "subject": "M04",
+    "attribute": "profession",
+    "value": "Government department director",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D028"
+    ]
+  },
+  {
+    "id": "D072",
+    "subject": "M04",
+    "attribute": "career_sector",
+    "value": "government",
+    "status": "proposed",
+    "provenance": {
+      "kind": "ai",
+      "source": "Codex provisional reporting classification, 2026-12-17, based on the supplied working profession in the character development conversation, §3. Not an author-approved individual sector decision; startup sector classification remains general business rather than an invented industry."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D071",
+      "D006"
+    ]
+  },
+  {
+    "id": "D073",
+    "subject": "M04",
+    "attribute": "military_background",
+    "value": "AMAN",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D022"
+    ]
+  },
+  {
+    "id": "D074",
+    "subject": "M04",
+    "attribute": "service",
+    "value": "active_reserve",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D026",
+      "D027"
+    ]
+  },
+  {
+    "id": "D075",
+    "subject": "M04",
+    "attribute": "military_assignment",
+    "value": {
+      "unit": "פיקוד הצפון",
+      "category": "field_intelligence",
+      "tenure": "current"
+    },
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D074",
+      "D073",
+      "D023"
+    ]
+  },
+  {
+    "id": "D076",
+    "subject": "M04",
+    "attribute": "military_post",
+    "value": "Intelligence assessment officer",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D075"
+    ]
+  },
+  {
+    "id": "D077",
+    "subject": "M05",
+    "attribute": "name",
+    "value": "Omer",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D078",
+    "subject": "M05",
+    "attribute": "profession",
+    "value": "Corporate attorney",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D028"
+    ]
+  },
+  {
+    "id": "D079",
+    "subject": "M05",
+    "attribute": "career_sector",
+    "value": "law",
+    "status": "proposed",
+    "provenance": {
+      "kind": "ai",
+      "source": "Codex provisional reporting classification, 2026-12-17, based on the supplied working profession in the character development conversation, §3. Not an author-approved individual sector decision; startup sector classification remains general business rather than an invented industry."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D078",
+      "D006"
+    ]
+  },
+  {
+    "id": "D080",
+    "subject": "M05",
+    "attribute": "military_background",
+    "value": "AMAN",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D022"
+    ]
+  },
+  {
+    "id": "D081",
+    "subject": "M05",
+    "attribute": "service",
+    "value": "active_reserve",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D026",
+      "D027"
+    ]
+  },
+  {
+    "id": "D082",
+    "subject": "M05",
+    "attribute": "military_assignment",
+    "value": {
+      "unit": "אוגדה 91",
+      "category": "field_intelligence",
+      "tenure": "current"
+    },
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D081",
+      "D080",
+      "D023"
+    ]
+  },
+  {
+    "id": "D083",
+    "subject": "M05",
+    "attribute": "military_post",
+    "value": "Divisional intelligence staff officer",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D082"
+    ]
+  },
+  {
+    "id": "D084",
+    "subject": "M06",
+    "attribute": "name",
+    "value": "Assaf",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D085",
+    "subject": "M06",
+    "attribute": "profession",
+    "value": "Fintech VP of Product",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D028"
+    ]
+  },
+  {
+    "id": "D086",
+    "subject": "M06",
+    "attribute": "career_sector",
+    "value": "technology",
+    "status": "proposed",
+    "provenance": {
+      "kind": "ai",
+      "source": "Codex provisional reporting classification, 2026-12-17, based on the supplied working profession in the character development conversation, §3. Not an author-approved individual sector decision; startup sector classification remains general business rather than an invented industry."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D085",
+      "D006"
+    ]
+  },
+  {
+    "id": "D087",
+    "subject": "M06",
+    "attribute": "military_background",
+    "value": "AMAN",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D022"
+    ]
+  },
+  {
+    "id": "D088",
+    "subject": "M06",
+    "attribute": "service",
+    "value": "active_reserve",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D026",
+      "D027"
+    ]
+  },
+  {
+    "id": "D089",
+    "subject": "M06",
+    "attribute": "military_assignment",
+    "value": {
+      "unit": "חטיבה 769",
+      "category": "field_intelligence",
+      "tenure": "current"
+    },
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D088",
+      "D087",
+      "D023"
+    ]
+  },
+  {
+    "id": "D090",
+    "subject": "M06",
+    "attribute": "military_post",
+    "value": "קמ״ן חטיבה",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D089"
+    ]
+  },
+  {
+    "id": "D091",
+    "subject": "M07",
+    "attribute": "name",
+    "value": "Gil",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D092",
+    "subject": "M07",
+    "attribute": "profession",
+    "value": "Private equity investment director",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D028"
+    ]
+  },
+  {
+    "id": "D093",
+    "subject": "M07",
+    "attribute": "career_sector",
+    "value": "business",
+    "status": "proposed",
+    "provenance": {
+      "kind": "ai",
+      "source": "Codex provisional reporting classification, 2026-12-17, based on the supplied working profession in the character development conversation, §3. Not an author-approved individual sector decision; startup sector classification remains general business rather than an invented industry."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D092",
+      "D006"
+    ]
+  },
+  {
+    "id": "D094",
+    "subject": "M07",
+    "attribute": "military_background",
+    "value": "AMAN",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D022"
+    ]
+  },
+  {
+    "id": "D095",
+    "subject": "M07",
+    "attribute": "service",
+    "value": "inactive_reserve",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D026",
+      "D027"
+    ]
+  },
+  {
+    "id": "D096",
+    "subject": "M07",
+    "attribute": "military_assignment",
+    "value": {
+      "unit": "אוגדה 36",
+      "category": "field_intelligence",
+      "tenure": "historical"
+    },
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D095",
+      "D094",
+      "D023"
+    ]
+  },
+  {
+    "id": "D097",
+    "subject": "M07",
+    "attribute": "military_post",
+    "value": "Divisional intelligence staff officer",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D096"
+    ]
+  },
+  {
+    "id": "D098",
+    "subject": "M08",
+    "attribute": "name",
+    "value": "Itai",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D099",
+    "subject": "M08",
+    "attribute": "profession",
+    "value": "Semiconductor R&D director",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D028"
+    ]
+  },
+  {
+    "id": "D100",
+    "subject": "M08",
+    "attribute": "career_sector",
+    "value": "technology",
+    "status": "proposed",
+    "provenance": {
+      "kind": "ai",
+      "source": "Codex provisional reporting classification, 2026-12-17, based on the supplied working profession in the character development conversation, §3. Not an author-approved individual sector decision; startup sector classification remains general business rather than an invented industry."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D099",
+      "D006"
+    ]
+  },
+  {
+    "id": "D101",
+    "subject": "M08",
+    "attribute": "military_background",
+    "value": "AMAN",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D022"
+    ]
+  },
+  {
+    "id": "D102",
+    "subject": "M08",
+    "attribute": "service",
+    "value": "active_reserve",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D026",
+      "D027"
+    ]
+  },
+  {
+    "id": "D103",
+    "subject": "M08",
+    "attribute": "military_assignment",
+    "value": {
+      "unit": "לשכת הרמטכ״ל",
+      "category": "senior_office",
+      "tenure": "current"
+    },
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D102",
+      "D101",
+      "D025"
+    ]
+  },
+  {
+    "id": "D104",
+    "subject": "M08",
+    "attribute": "military_post",
+    "value": "Intelligence staff officer",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D103"
+    ]
+  },
+  {
+    "id": "D105",
+    "subject": "F01",
+    "attribute": "name",
+    "value": "Michal",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D106",
+    "subject": "F01",
+    "attribute": "profession",
+    "value": "Hospital physician",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D032"
+    ]
+  },
+  {
+    "id": "D107",
+    "subject": "F01",
+    "attribute": "service",
+    "value": "civilian",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D032"
+    ]
+  },
+  {
+    "id": "D108",
+    "subject": "F02",
+    "attribute": "name",
+    "value": "Dana",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D109",
+    "subject": "F02",
+    "attribute": "profession",
+    "value": "Commercial litigation partner",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D032"
+    ]
+  },
+  {
+    "id": "D110",
+    "subject": "F02",
+    "attribute": "service",
+    "value": "civilian",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D032"
+    ]
+  },
+  {
+    "id": "D111",
+    "subject": "F03",
+    "attribute": "name",
+    "value": "Noa",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D112",
+    "subject": "F03",
+    "attribute": "profession",
+    "value": "Career officer in Unit 8200",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D029"
+    ]
+  },
+  {
+    "id": "D113",
+    "subject": "F03",
+    "attribute": "service",
+    "value": "career_officer",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D029"
+    ]
+  },
+  {
+    "id": "D114",
+    "subject": "F03",
+    "attribute": "military_assignment",
+    "value": {
+      "unit": "Unit 8200",
+      "category": "unit_8200",
+      "tenure": "current"
+    },
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D113",
+      "D030"
+    ]
+  },
+  {
+    "id": "D115",
+    "subject": "F03",
+    "attribute": "military_post",
+    "value": "ראש ענף",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D114"
+    ]
+  },
+  {
+    "id": "D116",
+    "subject": "F03",
+    "attribute": "rank",
+    "value": "סא״ל",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working roster rank only; §8 explicitly leaves open whether both female career officers should hold this rank."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D114"
+    ]
+  },
+  {
+    "id": "D117",
+    "subject": "F04",
+    "attribute": "name",
+    "value": "Roni",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D118",
+    "subject": "F04",
+    "attribute": "profession",
+    "value": "Clinical psychologist",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D032"
+    ]
+  },
+  {
+    "id": "D119",
+    "subject": "F04",
+    "attribute": "service",
+    "value": "civilian",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D032"
+    ]
+  },
+  {
+    "id": "D120",
+    "subject": "F05",
+    "attribute": "name",
+    "value": "Liat",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D121",
+    "subject": "F05",
+    "attribute": "profession",
+    "value": "Architecture firm partner",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D032"
+    ]
+  },
+  {
+    "id": "D122",
+    "subject": "F05",
+    "attribute": "service",
+    "value": "civilian",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D032"
+    ]
+  },
+  {
+    "id": "D123",
+    "subject": "F06",
+    "attribute": "name",
+    "value": "Tamar",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D124",
+    "subject": "F06",
+    "attribute": "profession",
+    "value": "Family law attorney",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D032"
+    ]
+  },
+  {
+    "id": "D125",
+    "subject": "F06",
+    "attribute": "service",
+    "value": "civilian",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D032"
+    ]
+  },
+  {
+    "id": "D126",
+    "subject": "F07",
+    "attribute": "name",
+    "value": "Yael",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D127",
+    "subject": "F07",
+    "attribute": "profession",
+    "value": "Career intelligence liaison officer with the Americans",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D029"
+    ]
+  },
+  {
+    "id": "D128",
+    "subject": "F07",
+    "attribute": "service",
+    "value": "career_officer",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D029"
+    ]
+  },
+  {
+    "id": "D129",
+    "subject": "F07",
+    "attribute": "military_assignment",
+    "value": {
+      "unit": "Intelligence liaison with the Americans",
+      "category": "american_liaison",
+      "tenure": "current"
+    },
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D128",
+      "D031"
+    ]
+  },
+  {
+    "id": "D130",
+    "subject": "F07",
+    "attribute": "military_post",
+    "value": "Intelligence liaison officer",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D129"
+    ]
+  },
+  {
+    "id": "D131",
+    "subject": "F07",
+    "attribute": "rank",
+    "value": "סא״ל",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working roster rank only; §8 explicitly leaves open whether both female career officers should hold this rank."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D129"
+    ]
+  },
+  {
+    "id": "D132",
+    "subject": "F08",
+    "attribute": "name",
+    "value": "Shira",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D133",
+    "subject": "F08",
+    "attribute": "profession",
+    "value": "Documentary filmmaker",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D032"
+    ]
+  },
+  {
+    "id": "D134",
+    "subject": "F08",
+    "attribute": "service",
+    "value": "civilian",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §3 — Working editorial roster, explicitly provisional. Fictional dates are unresolved; current/historical tenure is relative to the undated working snapshot."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D032"
+    ]
+  },
+  {
+    "id": "D135",
+    "subject": "C01",
+    "attribute": "marital_status",
+    "value": "Married, stable but strained",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D136",
+    "subject": "C01",
+    "attribute": "financial_negotiation",
+    "value": "Whether to upgrade their apartment or preserve financial independence",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D137",
+    "subject": "C01",
+    "attribute": "sexual_relationship",
+    "value": "Infrequent; disagreement over initiation",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D138",
+    "subject": "C02",
+    "attribute": "marital_status",
+    "value": "Married, considering separation",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D139",
+    "subject": "C02",
+    "attribute": "financial_negotiation",
+    "value": "Whether to accept an overseas relocation",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D140",
+    "subject": "C02",
+    "attribute": "sexual_relationship",
+    "value": "Long-term desire discrepancy",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D141",
+    "subject": "C03",
+    "attribute": "marital_status",
+    "value": "Married, emotionally close",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D142",
+    "subject": "C03",
+    "attribute": "financial_negotiation",
+    "value": "Whether to have a third child given their career trajectories",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D143",
+    "subject": "C03",
+    "attribute": "sexual_relationship",
+    "value": "Affectionate but increasingly scheduled",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D144",
+    "subject": "C04",
+    "attribute": "marital_status",
+    "value": "Married, recovering from a crisis",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D145",
+    "subject": "C04",
+    "attribute": "financial_negotiation",
+    "value": "Whether to financially support aging parents",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D146",
+    "subject": "C04",
+    "attribute": "sexual_relationship",
+    "value": "Rebuilding intimacy after prolonged estrangement",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D147",
+    "subject": "C05",
+    "attribute": "marital_status",
+    "value": "Married, increasingly independent",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D148",
+    "subject": "C05",
+    "attribute": "financial_negotiation",
+    "value": "Whether he can afford to leave salaried employment",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D149",
+    "subject": "C05",
+    "attribute": "sexual_relationship",
+    "value": "Negotiating sexual exclusivity",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D150",
+    "subject": "C06",
+    "attribute": "marital_status",
+    "value": "Separated, not divorced",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D151",
+    "subject": "C06",
+    "attribute": "financial_negotiation",
+    "value": "Division of jointly accumulated assets",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D152",
+    "subject": "C06",
+    "attribute": "sexual_relationship",
+    "value": "No longer sexually intimate with each other",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D153",
+    "subject": "C07",
+    "attribute": "marital_status",
+    "value": "Married, outwardly successful",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D154",
+    "subject": "C07",
+    "attribute": "financial_negotiation",
+    "value": "Whether she should sacrifice pension security to establish a business",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D128",
+      "D127"
+    ]
+  },
+  {
+    "id": "D155",
+    "subject": "C07",
+    "attribute": "sexual_relationship",
+    "value": "Active but unequal in satisfaction",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D156",
+    "subject": "C08",
+    "attribute": "marital_status",
+    "value": "Married, renegotiating their partnership",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D157",
+    "subject": "C08",
+    "attribute": "financial_negotiation",
+    "value": "Whether to sell vested shares or retain concentrated exposure",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D158",
+    "subject": "C08",
+    "attribute": "sexual_relationship",
+    "value": "Mutually satisfying, disrupted by reserve duty",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §4 — Provisional narrative starting point; timing and negotiation outcomes are unresolved."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D102"
+    ]
+  },
+  {
+    "id": "D159",
+    "subject": "M01",
+    "attribute": "reserve_cessation_reason",
+    "value": "Released from reserve duty",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §5 — Proposed during editorial development; not explicitly approved by the author. No discharge date or diagnosis is established."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D053"
+    ]
+  },
+  {
+    "id": "D160",
+    "subject": "M02",
+    "attribute": "reserve_cessation_reason",
+    "value": "Voluntarily stopped following eligibility for exemption",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §5 — Proposed during editorial development; not explicitly approved by the author. No discharge date or diagnosis is established."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D060"
+    ]
+  },
+  {
+    "id": "D161",
+    "subject": "M07",
+    "attribute": "reserve_cessation_reason",
+    "value": "Medical exemption",
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §5 — Proposed during editorial development; not explicitly approved by the author. No discharge date or diagnosis is established."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D095"
+    ]
+  },
+  {
+    "id": "D162",
+    "subject": "book",
+    "attribute": "exact_ages_and_birth_dates",
+    "value": null,
+    "status": "undecided",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §8 — Exact ages and dates of birth."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D005",
+      "D003"
+    ]
+  },
+  {
+    "id": "D163",
+    "subject": "book",
+    "attribute": "surnames_and_family_backgrounds",
+    "value": null,
+    "status": "undecided",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §8 — Surnames and family backgrounds."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D164",
+    "subject": "book",
+    "attribute": "children_counts_and_ages",
+    "value": null,
+    "status": "undecided",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §8 — Number and ages of children."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D142"
+    ]
+  },
+  {
+    "id": "D165",
+    "subject": "book",
+    "attribute": "marriage_dates",
+    "value": null,
+    "status": "undecided",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §8 — Marriage dates."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D166",
+    "subject": "book",
+    "attribute": "military_ranks_and_promotion_histories",
+    "value": null,
+    "status": "undecided",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §8 — Military ranks and promotion histories."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D116",
+      "D131"
+    ]
+  },
+  {
+    "id": "D167",
+    "subject": "husbands",
+    "attribute": "reserve_discharge_dates",
+    "value": null,
+    "status": "undecided",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §8 — Reserve discharge dates."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D053",
+      "D060",
+      "D095"
+    ]
+  },
+  {
+    "id": "D168",
+    "subject": "book",
+    "attribute": "historical_unit_names_and_structures",
+    "value": null,
+    "status": "undecided",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §8 — Historically accurate names and structures of military units between 2002 and 2027."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D002",
+      "D054",
+      "D061",
+      "D068",
+      "D075",
+      "D082",
+      "D089",
+      "D096",
+      "D103"
+    ]
+  },
+  {
+    "id": "D169",
+    "subject": "husbands",
+    "attribute": "senior_office_reserve_appointment_plausibility",
+    "value": null,
+    "status": "undecided",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §8 — Institutional plausibility of reserve appointments in the offices of the head of AMAN and chief of staff."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D068",
+      "D103"
+    ]
+  },
+  {
+    "id": "D170",
+    "subject": "F07",
+    "attribute": "american_liaison_organizational_designation",
+    "value": null,
+    "status": "undecided",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §8 — Exact organizational designation of the American intelligence liaison unit."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D129"
+    ]
+  },
+  {
+    "id": "D171",
+    "subject": "wives",
+    "attribute": "female_career_officer_rank_choice",
+    "value": null,
+    "status": "undecided",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §8 — Whether both female career officers should hold the rank of סא״ל."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D116",
+      "D131"
+    ]
+  },
+  {
+    "id": "D172",
+    "subject": "C07",
+    "attribute": "yael_business_service_and_pension",
+    "value": null,
+    "status": "undecided",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §8 — How Yael's proposed business decision relates to her career military obligations and pension."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D128",
+      "D154"
+    ]
+  },
+  {
+    "id": "D173",
+    "subject": "book",
+    "attribute": "negotiation_timing",
+    "value": null,
+    "status": "undecided",
+    "provenance": {
+      "kind": "author",
+      "source": "Character development conversation, 2026-12-17; supplied in “Hard Negotiations — Populate the editorial character database” and adopted for local implementation by the present author request, §8 — When each financial, marital and sexual negotiation takes place."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D136",
+      "D135",
+      "D137",
+      "D139",
+      "D138",
+      "D140",
+      "D142",
+      "D141",
+      "D143",
+      "D145",
+      "D144",
+      "D146",
+      "D148",
+      "D147",
+      "D149",
+      "D151",
+      "D150",
+      "D152",
+      "D154",
+      "D153",
+      "D155",
+      "D157",
+      "D156",
+      "D158"
+    ]
+  },
+  {
+    "id": "D174",
+    "subject": "retreat",
+    "attribute": "conversation_format",
+    "value": {
+      "direction": "Most retreat conversations happen outside a moderated discussion with all eight men seated in a circle. Occasional gatherings and deliberate personal sharing remain possible. The examples are illustrative and do not establish particular scenes or individual habits.",
+      "author_wording": "the actual conversations at the retreat are for the most part NOT everyone in a circle having a moderated discussion. It could be two people out for a ciggarette, four people over the grill making meat, or semi-formal things where one person is sharing something personal about himself."
+    },
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Agam Rafaeli-Farhadian, Telegram messages 163199942 and 163220847, 2026-12-17; H1 of the retreat conversation handoff."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D004"
+    ]
   }
 ]

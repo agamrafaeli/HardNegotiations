@@ -12,6 +12,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import schema_check
 import constraints
+import roster
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / 'editorial/data'
@@ -97,6 +98,7 @@ def validate(data):
     for row in con.execute((ROOT/'editorial/queries/contradictions.sql').read_text()):
         errors.append('Contradictory canon: '+str(tuple(row)))
     errors.extend(constraints.validate(con))
+    errors.extend(roster.validate(con))
     for correction in con.execute('SELECT * FROM active_corrections'):
         rule=json.loads(correction['rule'])
         subjects={r[0] for r in con.execute('SELECT subject FROM correction_subjects WHERE correction_id=?',(correction['id'],))}
@@ -152,9 +154,10 @@ def historical_errors(data, ref):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command',choices=['validate','build','query'])
-    parser.add_argument('query',nargs='?',choices=['professions','finances','missing','contradictions','impact'])
-    parser.add_argument('--at',type=date.fromisoformat,default=date(2030,1,1))
+    parser.add_argument('command',choices=['validate','build','query','reports'])
+    parser.add_argument('query',nargs='?',choices=['professions','finances','missing','contradictions','impact',*roster.REPORTS])
+    parser.add_argument('--at',type=date.fromisoformat,
+                        help='Fictional snapshot date; working reports are undated by default, legacy SQL queries default to 2030-01-01')
     parser.add_argument('--decision',default='D003')
     parser.add_argument('--baseline',help='Git ref against which historical records must remain unchanged')
     args=parser.parse_args()
@@ -170,10 +173,30 @@ def main():
             dest=ROOT/'editorial/generated/editorial.sqlite'; dest.parent.mkdir(exist_ok=True)
             temp=dest.with_suffix('.tmp'); temp.unlink(missing_ok=True)
             con=database(data,temp); con.close(); temp.replace(dest); print(dest); return 0
+        if args.command=='reports':
+            import roster_markdown
+            dest=ROOT/'editorial/generated'; dest.mkdir(exist_ok=True)
+            con=database(data)
+            try:
+                reports=[roster.report(con,name,args.at.isoformat() if args.at else None) for name in roster.REPORTS]
+            finally:
+                con.close()
+            for report in reports:
+                (dest/f'{report["report"]}.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+            document=dest/'character-matrices.md'
+            document.write_text(roster_markdown.render(reports))
+            print(f'{document} (and {len(reports)} JSON reports)'); return 0
         if not args.query: parser.error('query requires a report name')
         con=database(data)
-        rows=con.execute((ROOT/f'editorial/queries/{args.query}.sql').read_text(),{'at':args.at.isoformat(),'decision':args.decision})
-        print(json.dumps([dict(r) for r in rows],ensure_ascii=False,indent=2))
+        try:
+            if args.query in roster.REPORTS:
+                result=roster.report(con,args.query,args.at.isoformat() if args.at else None)
+            else:
+                rows=con.execute((ROOT/f'editorial/queries/{args.query}.sql').read_text(),{'at':(args.at or date(2030,1,1)).isoformat(),'decision':args.decision})
+                result=[dict(r) for r in rows]
+        finally:
+            con.close()
+        print(json.dumps(result,ensure_ascii=False,indent=2))
         return 0
     except (ValueError,TypeError,KeyError,sqlite3.Error) as e:
         print(f'Invalid editorial data: {e}',file=sys.stderr); return 1
